@@ -25,7 +25,6 @@
 
 
 import sys
-import os
 import struct
 
 if len(sys.argv) < 5:
