@@ -148,7 +148,7 @@ Will cause a memory display from decimal address 4096. In the
 display, the hex address ($1000) will be shown. Similarly,
 
 ```
-+2048 lda#%10000000
+a +1024 lda#%10000000
 ```
 
 Will be converted to assemble: "a $0400 lda #$80"
